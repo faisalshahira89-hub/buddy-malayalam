@@ -17,7 +17,12 @@
   <sub>#3 on GitHub Trending for Java</sub>
 </p>
 
-# Buddy
+> **Buddy Malayalam Edition (`v3.0.3-ml`)** — Customized version of [`ghorbelhamdi/buddy-android`](https://github.com/ghorbelhamdi/buddy-android) (Apache License 2.0).
+> - **Original project & copyright:** [`ghorbelhamdi/buddy-android`](https://github.com/ghorbelhamdi/buddy-android)
+> - **Changes in this edition:** 100% English UI with Malayalam & Manglish AI prompts, `ml-IN` voice input & Unicode TTS detection, Malayalam safety guard keywords, free-first `OpenCode` default, Google AI Studio (Gemini) priority, OAuth/paste-code sign-in fixes, and [MALAYALAM-SETUP.md](MALAYALAM-SETUP.md).
+> - **Direct APK Download (`v3.0.3-ml`, 8.8 MB):** [Download buddy-malayalam.apk](https://raw.githubusercontent.com/faisalshahira89-hub/buddy-malayalam/main/dist/buddy-malayalam.apk) · [Release Notes](https://github.com/faisalshahira89-hub/buddy-malayalam/releases/tag/v3.0.3-ml)
+
+# Buddy (Malayalam Edition)
 
 **A floating chat bubble that lets Claude Code, Codex, OpenCode, Antigravity, Grok, Copilot or Pi use your Android phone.**
 
