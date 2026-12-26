@@ -268,14 +268,14 @@ public class OnboardingActivity extends Screen implements Account.Listener {
         header(R.drawable.ms_forum, getString(R.string.onboarding_brain_title), getString(R.string.onboarding_brain_text), false);
         String cur = Prefs.agents(this);
         String[][] opts = {
-                {"claude", "Claude Code", getString(R.string.onboarding_brain_claude)},
-                {"codex", "Codex", getString(R.string.onboarding_brain_codex)},
                 {"opencode", "OpenCode", getString(R.string.onboarding_brain_opencode)},
                 {"agy", "Antigravity", getString(R.string.onboarding_brain_agy)},
-                {"grok", "Grok", getString(R.string.onboarding_brain_grok)},
                 {"copilot", "Copilot", getString(R.string.onboarding_brain_copilot)},
-                {"pi", "Pi", getString(R.string.onboarding_brain_pi)},
+                {"grok", "Grok", getString(R.string.onboarding_brain_grok)},
                 {"vibe", "Mistral Vibe", getString(R.string.onboarding_brain_vibe)},
+                {"claude", "Claude Code", getString(R.string.onboarding_brain_claude)},
+                {"codex", "Codex", getString(R.string.onboarding_brain_codex)},
+                {"pi", "Pi", getString(R.string.onboarding_brain_pi)},
                 {"muse", "Muse Code", getString(R.string.onboarding_brain_muse)},
                 {"hermes", "Hermes", getString(R.string.onboarding_brain_hermes)},
                 {"both", "Claude Code + Codex", getString(R.string.onboarding_brain_both)},
@@ -309,7 +309,7 @@ public class OnboardingActivity extends Screen implements Account.Listener {
             t.setPaddingRelative(dp(this, 14), 0, dp(this, 8), 0);
             LinearLayout tr = row(this);
             tr.addView(title(this, o[1], 16));
-            if ("claude".equals(o[0])) {
+            if ("opencode".equals(o[0])) {
                 TextView tag = monoText(this, getString(R.string.onboarding_recommended), 11, ACCENT_TEXT);
                 tag.setPaddingRelative(dp(this, 6), dp(this, 1), dp(this, 6), dp(this, 1));
                 tag.setBackground(rounded(this, ACCENT_SOFT, 6));

@@ -8,6 +8,15 @@
 - **മലയാളം Voice Input & Text-to-Speech**: `ml-IN` ഡിഫോൾട്ട് വോയ്‌സ് ഭാഷയായി ചേർത്തു (`en-US` fallback സഹിതം). മലയാളം അക്ഷരങ്ങൾ തിരിച്ചറിഞ്ഞ് TTS സ്വയം `ml-IN` വോയ്‌സ് തിരഞ്ഞെടുക്കും.
 - **മലയാളം Safety Guard (`Guard.java`)**: "അയക്കുക", "പണമടയ്ക്കുക", "വാങ്ങുക", "ഓർഡർ", "ഇല്ലാതാക്കുക", "വിളിക്കുക" തുടങ്ങിയ ബട്ടണുകൾ അമർത്തുന്നതിന് മുൻപ് Buddy നിർബന്ധമായും നിങ്ങളുടെ അനുമതി ചോദിക്കും.
 - **Google AI Studio (Gemini) മുൻഗണന**: API Provider ലിസ്റ്റിൽ **Google AI Studio (Gemini)** ഏറ്റവും മുകളിൽ നൽകിയിരിക്കുന്നു.
+- **Free-First Setup**: ആദ്യം തുറക്കുമ്പോൾ തന്നെ **OpenCode (100% Free)** Default ആയി തിരഞ്ഞെടുക്കപ്പെട്ടിരിക്കും.
+
+## ഇത് പൂർണ്ണമായും Free ആണോ?
+- **അതെ, Buddy app 100% Free & Open Source ആണ്!**
+- **100% Free AI Options (പൈസ വേണ്ട):**
+  1. **OpenCode** — account/API key ഒന്നുമില്ലാതെ തന്നെ ഫ്രീ മോഡലുകൾ പ്രവർത്തിക്കും.
+  2. **Google AI Studio (Gemini Free API Key)** — `OpenCode` തിരഞ്ഞെടുത്ത് https://aistudio.google.com/apikey key ചേർത്താൽ മതി.
+  3. **GitHub Copilot Free** / **Offline Local Models** (Gemma / Qwen ഫോണിൽ തന്നെ).
+- **ശ്രദ്ധിക്കുക:** **Claude Code** ഉപയോഗിക്കാൻ Paid **Claude Pro / Max** subscription വേണം. Free Claude അക്കൗണ്ടിൽ login ചെയ്യുമ്പോൾ paste ചെയ്യാനുള്ള code വരില്ല!
 
 ---
 

@@ -1664,7 +1664,8 @@ final class Account {
                         if (url == null) {
                             Matcher m = u.matcher(plain);
                             if (m.find()) {
-                                url = opencode() || vibe() ? m.group(1) : m.group();
+                                String rawUrl = opencode() || vibe() ? m.group(1) : m.group();
+                                url = rawUrl.replaceAll("[)\\]>.,;\"']+$", "");
                                 state = Uri.parse(url).getQueryParameter("state");
                                 // a device flow (Codex, Grok, Copilot, OpenCode) also needs its code before the screen
                                 // is useful (OpenCode prints the code first: it may have come in an earlier piece)

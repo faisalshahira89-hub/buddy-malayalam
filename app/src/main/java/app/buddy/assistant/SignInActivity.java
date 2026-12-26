@@ -34,8 +34,8 @@ public class SignInActivity extends Screen implements Account.Listener {
     protected void onCreate(Bundle state) {
         super.onCreate(state);
         acc = Account.of(getIntent().getStringExtra("agent"));
-        // (where Buddy can't read the page's code off the screen, the user brings it: the field for it is open)
-        if (!Edition.FULL && !Edition.localScreen()) pasteOpen = true;
+        // Keep the paste-code box expanded by default for agents that finish sign-in with a code (Claude, Antigravity)
+        if (acc.pastesCode() || (!Edition.FULL && !Edition.localScreen())) pasteOpen = true;
         LinearLayout root = column(this);
         root.setBackgroundColor(BG);
         root.setFitsSystemWindows(true);
@@ -209,6 +209,7 @@ public class SignInActivity extends Screen implements Account.Listener {
                 if (acc.url == null) {
                     header(R.drawable.ms_shield_person, getString(R.string.signin_sign_in), getString(R.string.signin_starting), false);
                     spinnerRow();
+                    secondary(getString(android.R.string.cancel), v -> acc.cancelLogin());
                     break;
                 }
                 if (acc.remote) {
@@ -710,7 +711,12 @@ public class SignInActivity extends Screen implements Account.Listener {
             gp.setMarginStart(dp(this, 8));
             r.addView(go, gp);
             go.setOnClickListener(v -> {
-                if (!acc.submit(et.getText().toString())) {
+                String raw = et.getText().toString().trim();
+                String extracted = acc.findCode(raw);
+                String send = extracted != null ? extracted : raw;
+                if (send.isEmpty()) {
+                    Toast.makeText(this, acc.agy() ? R.string.signin_paste_help_agy : R.string.signin_paste_help, Toast.LENGTH_SHORT).show();
+                } else if (!acc.submit(send)) {
                     Toast.makeText(this, R.string.signin_start_again, Toast.LENGTH_SHORT).show();
                 }
             });

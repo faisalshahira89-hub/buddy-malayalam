@@ -30,8 +30,8 @@
     <string name="onboarding_welcome_ask_title">Ask in plain words</string>
     <!-- Two example requests a user could type. Translate them naturally and use your language's quotation marks. -->
     <string name="onboarding_welcome_ask_text">\"Reply to Sam that I\'m late\", \"add milk to my basket\".</string>
-    <string name="onboarding_welcome_plan_title">Your own plan, no API key</string>
-    <string name="onboarding_welcome_plan_text">Runs Claude Code from your Claude subscription. Codex with a ChatGPT plan, Antigravity with a Google account, Grok with a Google or X account, Copilot with a GitHub account, Pi with a plan or API key you connect, and OpenCode\'s free models work too.</string>
+    <string name="onboarding_welcome_plan_title">Free options + your own plans</string>
+    <string name="onboarding_welcome_plan_text">Free: OpenCode (no account needed), Google AI Studio (Gemini free API key), GitHub Copilot Free, or offline models on this phone. Paid plans (Claude Pro/Max, ChatGPT Plus/Pro) are optional.</string>
     <string name="onboarding_welcome_control_title">You stay in control</string>
     <string name="onboarding_welcome_control_text">Sending, posting, buying and deleting always ask first.</string>
     <!-- Small lowercase mono line under the list. -->
@@ -42,9 +42,9 @@
     <string name="onboarding_brain_title">Choose your agent</string>
     <!-- "Settings" = Buddy's own Settings tab. -->
     <string name="onboarding_brain_text">Who answers your chats. You can add others later in Settings.</string>
-    <string name="onboarding_brain_claude">Uses your Claude subscription (Pro or Max).</string>
+    <string name="onboarding_brain_claude">PAID: Requires Claude Pro or Max plan (free Claude accounts do not get a login code).</string>
     <string name="onboarding_brain_codex">Uses your ChatGPT plan.</string>
-    <string name="onboarding_brain_opencode">No account needed. Connect your own providers later.</string>
+    <string name="onboarding_brain_opencode">100% Free — no account or card needed. Also supports free Google Gemini API key.</string>
     <string name="onboarding_brain_local_title">Local model</string>
     <string name="onboarding_brain_local">Ollama, LM Studio or llama.cpp on your own computer. Nothing goes to an AI company. Runs through OpenCode.</string>
     <string name="onboarding_local_server_title">Your model server</string>
@@ -857,7 +857,7 @@
     <string name="signin_title_google">Sign in to Google</string>
     <string name="signin_title_grok">Sign in to Grok</string>
     <string name="signin_title_github">Sign in to GitHub</string>
-    <string name="signin_sub_claude">Use your Claude account (Pro or Max). Your browser opens; approve there and Buddy comes back by itself.</string>
+    <string name="signin_sub_claude">PAID plan required (Claude Pro or Max). Free Claude accounts will not receive a login code — for free use, choose OpenCode or Google AI Studio (Gemini free key).</string>
     <string name="signin_sub_chatgpt">Use your ChatGPT account (Plus, Pro or Business). Your browser opens; approve there and Buddy comes back by itself.</string>
     <string name="signin_sub_agy">Use your Google account. Your browser opens; sign in there and Buddy picks up the code by itself. Antigravity waits about a minute.</string>
     <string name="signin_sub_grok">Use your Grok account; signing in with Google or X works too. Your browser opens with a code; confirm it there and Buddy comes back by itself.</string>

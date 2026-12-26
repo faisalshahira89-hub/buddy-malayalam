@@ -295,7 +295,7 @@ final class Prefs {
 
     /** Which agent answers the bubble: "claude" (default), "codex", "opencode", "agy", "grok", "copilot" or "pi". */
     static String backend(Context c) {
-        return sp(c).getString("backend", "claude");
+        return sp(c).getString("backend", "opencode");
     }
 
     static void setBackend(Context c, String backend) {
@@ -963,7 +963,7 @@ final class Prefs {
     /** Which agents the user wants: "claude", "codex", "opencode", "agy", "grok", "copilot", "pi" or "both" (Claude Code and
      *  Codex). */
     static String agents(Context c) {
-        return sp(c).getString("agents", "claude");
+        return sp(c).getString("agents", "opencode");
     }
 
     static void setAgents(Context c, String a) {
