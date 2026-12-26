@@ -13,14 +13,13 @@ public class BuddyApp extends Application {
         ctx = this;
         try {
             android.content.SharedPreferences sp = getSharedPreferences("buddy", MODE_PRIVATE);
-            if (!sp.getBoolean("ui_en_default_v2", false)) {
-                boolean wasAutoMl = sp.getBoolean("ml_locale_init", false);
-                sp.edit().putBoolean("ui_en_default_v2", true).apply();
+            if (!sp.getBoolean("ui_en_only_v3", false)) {
+                sp.edit().putBoolean("ui_en_only_v3", true).apply();
                 if (android.os.Build.VERSION.SDK_INT >= 33) {
                     android.app.LocaleManager lm = getSystemService(android.app.LocaleManager.class);
                     if (lm != null) {
                         android.os.LocaleList cur = lm.getApplicationLocales();
-                        if (cur.isEmpty() || (wasAutoMl && "ml".equals(cur.toLanguageTags()))) {
+                        if (cur.isEmpty() || "ml".equals(cur.toLanguageTags()) || cur.toLanguageTags().startsWith("ml-")) {
                             lm.setApplicationLocales(android.os.LocaleList.forLanguageTags("en"));
                         }
                     }
